@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Runtime artifacts
+run/
+logs/
+config/
+*.p12
+*.jks
+
+# Scratch
+build-shots/
+
+#
+docs/

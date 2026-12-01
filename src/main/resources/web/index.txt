@@ -1,0 +1,15 @@
+index.html
+assets/app.css
+assets/app.js
+assets/api.js
+assets/ui.js
+assets/i18n.js
+assets/icons.js
+assets/components.js
+assets/views/auth.js
+assets/views/dashboard.js
+assets/views/snapshots.js
+assets/views/create.js
+assets/views/tasks.js
+assets/views/audit.js
+assets/views/system.js

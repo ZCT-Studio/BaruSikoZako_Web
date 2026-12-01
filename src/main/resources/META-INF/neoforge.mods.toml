@@ -1,0 +1,19 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MPL-2.0"
+issueTrackerURL="https://github.com/ZCT-Studio/BaruSikoZako_Web/issues"
+
+[[mods]]
+modId="barusikozako_web"
+version="${version}"
+displayName="BaruSikoZako Web"
+authors="WJiangzhi"
+description="Web console for BaruSikoZako. Uses only the public backup API and references no mod loader or Minecraft classes."
+displayURL="https://github.com/ZCT-Studio/BaruSikoZako_Web"
+
+[[dependencies.barusikozako_web]]
+modId="barusikozako_api"
+type="required"
+versionRange="[1.3.0,)"
+ordering="AFTER"
+side="BOTH"
